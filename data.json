@@ -1,0 +1,169 @@
+{
+  "updatedAt": "13 Dec 2026, 09:42 PM (Dhaka)",
+  "crops": [
+    {
+      "id": "aus",
+      "en": "Aus Rice",
+      "bn": "আউশ ধান",
+      "cy": 27.5,
+      "py": 26.1,
+      "buy": 38,
+      "peak": 48,
+      "change": -1.0
+    },
+    {
+      "id": "aman",
+      "en": "Aman Rice",
+      "bn": "আমন ধান",
+      "cy": 150.2,
+      "py": 146.8,
+      "buy": 40,
+      "peak": 50,
+      "change": 0.8
+    },
+    {
+      "id": "boro",
+      "en": "Boro Rice",
+      "bn": "বোরো ধান",
+      "cy": 210.5,
+      "py": 205.3,
+      "buy": 42,
+      "peak": 54,
+      "change": 0.3
+    },
+    {
+      "id": "potato",
+      "en": "Potato",
+      "bn": "আলু",
+      "cy": 106.5,
+      "py": 104.2,
+      "buy": 29,
+      "peak": 52,
+      "change": 3.5
+    },
+    {
+      "id": "onion",
+      "en": "Onion",
+      "bn": "পেঁয়াজ",
+      "cy": 25.8,
+      "py": 24.1,
+      "buy": 67,
+      "peak": 115,
+      "change": -1.2
+    },
+    {
+      "id": "lentil",
+      "en": "Lentil",
+      "bn": "মসুর ডাল",
+      "cy": 1.85,
+      "py": 1.72,
+      "buy": 119,
+      "peak": 148,
+      "change": 3.1
+    },
+    {
+      "id": "garlic",
+      "en": "Garlic",
+      "bn": "রসুন",
+      "cy": 5.12,
+      "py": 4.85,
+      "buy": 146,
+      "peak": 235,
+      "change": 0.8
+    },
+    {
+      "id": "wheat",
+      "en": "Wheat",
+      "bn": "গম",
+      "cy": 11.8,
+      "py": 11.2,
+      "buy": 46,
+      "peak": 56,
+      "change": 0.8
+    },
+    {
+      "id": "chili",
+      "en": "Dry Chili",
+      "bn": "শুকনা মরিচ",
+      "cy": 1.65,
+      "py": 1.58,
+      "buy": 281,
+      "peak": 360,
+      "change": -1.5
+    }
+  ],
+  "news": [
+    {
+      "en": "কৃষক কার্ড থাকলেই মিলবে আবহাওয়ার আগাম বার্তা, সাথে আরও যে ১০টি সরকারি সুবিধা",
+      "bn": "কৃষক কার্ড থাকলেই মিলবে আবহাওয়ার আগাম বার্তা, সাথে আরও যে ১০টি সরকারি সুবিধা",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Mon, 02 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02N1doT0UzaUdqeUtza2JhZWVRb041WXdvYXRfTEloU3hmdnV5cUxVRWFhYWpfQ1Q1OGxlLUNyOXhKa1czMHNqMFUzeXc3N2FqZG1lMENteGpBVjVXUlE?oc=5"
+    },
+    {
+      "en": "এগ্রিকালচার শিল্প দক্ষতা পরিষদের সহ-সভাপতি মনোনীত হলেন সাকিফ শামীম",
+      "bn": "এগ্রিকালচার শিল্প দক্ষতা পরিষদের সহ-সভাপতি মনোনীত হলেন সাকিফ শামীম",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Tue, 04 Aug 2026",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0teGQxdEswWXFNWm8wZ0QyQWNFRVV1NXp0X3dUX0ZrMkVQOVJYWWc0YWNfeEVmRkhTUlN0YU9Md1BOZG5YMFVMRlRCV2kzTEtQRjhV?oc=5"
+    },
+    {
+      "en": "জাতীয় কৃষি দিবস • কৃষি এখনো বাংলাদেশে কর্মসংস্থানের বড় খাত",
+      "bn": "জাতীয় কৃষি দিবস • কৃষি এখনো বাংলাদেশে কর্মসংস্থানের বড় খাত",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Sat, 14 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uMTd3ZWFDSXlJMklWZy04SV93SUJrY0pSdGdjay00WnA1ZEc3cG1mbTdCZ0Q5MElmQS1wY21nV0t1UVJHZ0lRQVU2YjRXbzRrbzd4LXNPc3QyalhPRld3NnNYOThFQ2ZTVFQ2a1FVVlNxLWs?oc=5"
+    },
+    {
+      "en": "কৃষকদের সুবিধা দিতে এসএএফ বাংলাদেশ ও নাবিল গ্রুপের সমঝোতা স্মারক",
+      "bn": "কৃষকদের সুবিধা দিতে এসএএফ বাংলাদেশ ও নাবিল গ্রুপের সমঝোতা স্মারক",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Tue, 19 May 2026",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EcFRXSzRIdFgtRUJYZEtBaVlQUW1FZUF6ZElNSVppRUF0c2h5SVR4TlNCZ2VDR1NjR01oeVpFTEhYb1hSUE40dkdnQUJNcjZ0dlBDSTlNWm9tR0xfaDFVaGxaSFdaZmfSAXRBVV95cUxOY3NzbS1NY20wVlAydG1SanJJcE1sWGk3TWNrdDdmTWQ2ZHRaYzlFVHhPREdqMVNkejlGVGFkZTd2QnJjWmo2RW5QTWE0aGt4Smtha211eWZyN0J3V0ZlaHhWVG13SVM0ejF0dklEaEpnQnY3Nw?oc=5"
+    },
+    {
+      "en": "কৃষির মাধ্যমে উদ্যোক্তা ও কর্মসংস্থান সম্ভব",
+      "bn": "কৃষির মাধ্যমে উদ্যোক্তা ও কর্মসংস্থান সম্ভব",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Sun, 31 Jul 2022",
+      "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOQS10YUtnSmN6S0lrdHhKRTJneWpBbEVvZ2ktUzdFRkdLODhDZnBSeVBqWXVoVDdrRDJwRkMwQXJBaFBEMnR1dmJXUE9RR2xRVHhpVTQ5akhONWFKU05PdllRWk1ZWGVrZ0ZKeHlBNTZXSHdxYk1UYVZwS3o2dzE2TFkxNThnUVctaG5GaGYtcVRHMnVFQXJIRkZLSV9zOEFGY0pZZ0x0c01PRG40TlZ5b09vaENURllFLU9TNU0zaC1tOHFRbWxiLUg1N2FuRU5UTnFoakdfUW9vemxFY283T3lIS0p1clhiRlVvOFVIYVVqZXVhR3FYb1haSVk5S242X2puR3BDVDZjbm1jQU5vcXhGMGNyU3ROYTlBeGE1R1JFSjhBVlA3SFUyeC1mUjJJakE4MHNFOEszcFBVa0lLbEJJbmdoWi1nekJERUNTZlJjRmtsVzlOVm5lUGZ1SHpTeXlzZ285OHdrbVpZci1RZFF1TC1FSmhkSS1wRmlocUZFeHFxbGVrY1U5Z1J0dWVFTEgySWttbDBOVUhkcm1hVWtiVXNRSW10VUd6SWgyaHhoTzR4NDFyeC1qRGtYUUNNSXhGUHFCUmg2WjdWX3B4SGcybkt6TXNEcVNGNF9PNE1HQkk4elNPVDlhYjgyeTJFMmdlY2ZtRmZlb0QySGJtY3Y2T2x6bjlNdXBUQy1oT0pjbW9XcWtyRU5yTEMxLU5OU1BSb2JKeHp5RC1yNzA0TEg5a2pTekhmZTBQVGNZRDF5Mk94SVQ1Yw?oc=5"
+    },
+    {
+      "en": "কীটনাশক আমদানি কমেছে, ফসল উৎপাদন ব্যাহতের শঙ্কা",
+      "bn": "কীটনাশক আমদানি কমেছে, ফসল উৎপাদন ব্যাহতের শঙ্কা",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Tue, 14 Feb 2023",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QYWhRTDFMMTVCek5jeEVINGk0c1ZQZ3c0UTRLVjNuekRvMlNxSnZEYW9ISmZTRl9pUDVzejEyS3lXbDJTdHYxRWg4bTV1NmlGa2xPYlcyV0Y4NDJmanVVb0NHeVdyaUdXZnpyVVh1M0tWcWRrM3Zsc0NLTQ?oc=5"
+    },
+    {
+      "en": "ব্রয়লার মুরগির মাংস ঝুঁকিপূর্ণ নয়: কৃষিমন্ত্রী",
+      "bn": "ব্রয়লার মুরগির মাংস ঝুঁকিপূর্ণ নয়: কৃষিমন্ত্রী",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Thu, 12 Jan 2023",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzFtNmI0VVBrb0YxSl9RZmstcHRZTGdFVGJ0UW9hbF9DaFFKTG1UQm82cm5kUWZIdjJXZDFLSUk2RTFQQW05eE9CcHBwa0x3VUs4WTJPNlVFQkRBQTE5NWtOenp5UllaRkdpaTduVk5WekxrUENrV1FFRzFvaFNONllSRXVfUmVHUUdzbTJUN096eS1CUmM2b2ZRcw?oc=5"
+    },
+    {
+      "en": "ডলার–সংকটের প্রভাব কৃষিযন্ত্রের বাজারে",
+      "bn": "ডলার–সংকটের প্রভাব কৃষিযন্ত্রের বাজারে",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Mon, 30 Oct 2023",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQcF9kYzg2bDREd3htdGRsc3BpREpad0lrbG1iS2lMMG9ZdTA3RWpUbnlGM2x6RzZyVnZRaEp0ZnZ6YTNEM245RWM5UXMzd3EzaDZHRGtkZlFDQdIBZ0FVX3lxTE1FZXVkWmotcENvOU9sMXpwWGxzVC1WMmhRZGg1VnlDVkJNNUppQ1c1ZnpRSEtSZ29zOHl3eDNwXzY5ekVkUmtDNnFiT1ZmRTZFYVU1NEwtUkJ1OHp1ekFaMjhvZk50MFU?oc=5"
+    }
+  ]
+}
