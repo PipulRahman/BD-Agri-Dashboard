@@ -1,5 +1,5 @@
 {
-  "updatedAt": "16 Dec 2026, 07:17 PM (Dhaka)",
+  "updatedAt": "17 Dec 2026, 02:11 PM (Dhaka)",
   "crops": [
     {
       "id": "aus",
@@ -9,7 +9,7 @@
       "py": 26.1,
       "buy": 38,
       "peak": 48,
-      "change": -0.8
+      "change": 0.2
     },
     {
       "id": "aman",
@@ -17,9 +17,9 @@
       "bn": "আমন ধান",
       "cy": 150.2,
       "py": 146.8,
-      "buy": 39,
+      "buy": 40,
       "peak": 50,
-      "change": -1.6
+      "change": 1.1
     },
     {
       "id": "boro",
@@ -27,9 +27,9 @@
       "bn": "বোরো ধান",
       "cy": 210.5,
       "py": 205.3,
-      "buy": 41,
+      "buy": 42,
       "peak": 54,
-      "change": -1.5
+      "change": -0.2
     },
     {
       "id": "potato",
@@ -37,9 +37,9 @@
       "bn": "আলু",
       "cy": 106.5,
       "py": 104.2,
-      "buy": 27,
+      "buy": 28,
       "peak": 52,
-      "change": -2.4
+      "change": 0.0
     },
     {
       "id": "onion",
@@ -47,9 +47,9 @@
       "bn": "পেঁয়াজ",
       "cy": 25.8,
       "py": 24.1,
-      "buy": 69,
+      "buy": 67,
       "peak": 115,
-      "change": 1.5
+      "change": -1.9
     },
     {
       "id": "lentil",
@@ -57,9 +57,9 @@
       "bn": "মসুর ডাল",
       "cy": 1.85,
       "py": 1.72,
-      "buy": 116,
+      "buy": 113,
       "peak": 148,
-      "change": 1.1
+      "change": -1.4
     },
     {
       "id": "garlic",
@@ -67,9 +67,9 @@
       "bn": "রসুন",
       "cy": 5.12,
       "py": 4.85,
-      "buy": 145,
+      "buy": 142,
       "peak": 235,
-      "change": 0.3
+      "change": -2.1
     },
     {
       "id": "wheat",
@@ -77,9 +77,9 @@
       "bn": "গম",
       "cy": 11.8,
       "py": 11.2,
-      "buy": 45,
+      "buy": 46,
       "peak": 56,
-      "change": -2.6
+      "change": 1.0
     },
     {
       "id": "chili",
@@ -87,9 +87,9 @@
       "bn": "শুকনা মরিচ",
       "cy": 1.65,
       "py": 1.58,
-      "buy": 292,
+      "buy": 284,
       "peak": 360,
-      "change": 2.6
+      "change": -0.3
     }
   ],
   "news": [
@@ -103,15 +103,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fVHVoaHdxYkV2U2JOZkxyZnFtNV9XZmtnVVJoZF9Ra2ZGYjdnUm92RDYzanJwOFBkTWVBMmdsbi1xckh3dEFaZTNoTU50bmRDRVgzdlVfbUFJWGhTVWNIODgyV3BFV29QRjF2M1F4S2NHdGM?oc=5"
     },
     {
-      "en": "কৃষক কার্ড থাকলেই মিলবে আবহাওয়ার আগাম বার্তা, সাথে আরও যে ১০টি সরকারি সুবিধা",
-      "bn": "কৃষক কার্ড থাকলেই মিলবে আবহাওয়ার আগাম বার্তা, সাথে আরও যে ১০টি সরকারি সুবিধা",
-      "src": "Google News RSS",
-      "dist": "Dhaka",
-      "crop": "aman",
-      "date": "Mon, 02 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02N1doT0UzaUdqeUtza2JhZWVRb041WXdvYXRfTEloU3hmdnV5cUxVRWFhYWpfQ1Q1OGxlLUNyOXhKa1czMHNqMFUzeXc3N2FqZG1lMENteGpBVjVXUlE?oc=5"
-    },
-    {
       "en": "এগ্রিকালচার শিল্প দক্ষতা পরিষদের সহ-সভাপতি মনোনীত হলেন সাকিফ শামীম",
       "bn": "এগ্রিকালচার শিল্প দক্ষতা পরিষদের সহ-সভাপতি মনোনীত হলেন সাকিফ শামীম",
       "src": "Google News RSS",
@@ -119,6 +110,15 @@
       "crop": "aman",
       "date": "Tue, 04 Aug 2026",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0teGQxdEswWXFNWm8wZ0QyQWNFRVV1NXp0X3dUX0ZrMkVQOVJYWWc0YWNfeEVmRkhTUlN0YU9Md1BOZG5YMFVMRlRCV2kzTEtQRjhV?oc=5"
+    },
+    {
+      "en": "কৃষক কার্ড থাকলেই মিলবে আবহাওয়ার আগাম বার্তা, সাথে আরও যে ১০টি সরকারি সুবিধা",
+      "bn": "কৃষক কার্ড থাকলেই মিলবে আবহাওয়ার আগাম বার্তা, সাথে আরও যে ১০টি সরকারি সুবিধা",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Mon, 02 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02N1doT0UzaUdqeUtza2JhZWVRb041WXdvYXRfTEloU3hmdnV5cUxVRWFhYWpfQ1Q1OGxlLUNyOXhKa1czMHNqMFUzeXc3N2FqZG1lMENteGpBVjVXUlE?oc=5"
     },
     {
       "en": "ঋণ নিয়ে কৃষি খাতে ২৪ হাজার ৬০০ কোটি টাকার বৃহৎ কর্মসূচি নিচ্ছে সরকার",
