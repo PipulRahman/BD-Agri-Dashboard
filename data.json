@@ -1,5 +1,5 @@
 {
-  "updatedAt": "17 Dec 2026, 02:11 PM (Dhaka)",
+  "updatedAt": "18 Dec 2026, 01:52 PM (Dhaka)",
   "crops": [
     {
       "id": "aus",
@@ -7,9 +7,9 @@
       "bn": "আউশ ধান",
       "cy": 27.5,
       "py": 26.1,
-      "buy": 38,
+      "buy": 39,
       "peak": 48,
-      "change": 0.2
+      "change": 3.0
     },
     {
       "id": "aman",
@@ -19,7 +19,7 @@
       "py": 146.8,
       "buy": 40,
       "peak": 50,
-      "change": 1.1
+      "change": 0.6
     },
     {
       "id": "boro",
@@ -29,7 +29,7 @@
       "py": 205.3,
       "buy": 42,
       "peak": 54,
-      "change": -0.2
+      "change": -0.1
     },
     {
       "id": "potato",
@@ -37,9 +37,9 @@
       "bn": "আলু",
       "cy": 106.5,
       "py": 104.2,
-      "buy": 28,
+      "buy": 29,
       "peak": 52,
-      "change": 0.0
+      "change": 2.0
     },
     {
       "id": "onion",
@@ -47,9 +47,9 @@
       "bn": "পেঁয়াজ",
       "cy": 25.8,
       "py": 24.1,
-      "buy": 67,
+      "buy": 70,
       "peak": 115,
-      "change": -1.9
+      "change": 2.2
     },
     {
       "id": "lentil",
@@ -57,9 +57,9 @@
       "bn": "মসুর ডাল",
       "cy": 1.85,
       "py": 1.72,
-      "buy": 113,
+      "buy": 112,
       "peak": 148,
-      "change": -1.4
+      "change": -2.8
     },
     {
       "id": "garlic",
@@ -67,9 +67,9 @@
       "bn": "রসুন",
       "cy": 5.12,
       "py": 4.85,
-      "buy": 142,
+      "buy": 143,
       "peak": 235,
-      "change": -2.1
+      "change": -1.7
     },
     {
       "id": "wheat",
@@ -77,9 +77,9 @@
       "bn": "গম",
       "cy": 11.8,
       "py": 11.2,
-      "buy": 46,
+      "buy": 45,
       "peak": 56,
-      "change": 1.0
+      "change": -2.1
     },
     {
       "id": "chili",
@@ -87,9 +87,9 @@
       "bn": "শুকনা মরিচ",
       "cy": 1.65,
       "py": 1.58,
-      "buy": 284,
+      "buy": 292,
       "peak": 360,
-      "change": -0.3
+      "change": 2.5
     }
   ],
   "news": [
@@ -103,15 +103,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fVHVoaHdxYkV2U2JOZkxyZnFtNV9XZmtnVVJoZF9Ra2ZGYjdnUm92RDYzanJwOFBkTWVBMmdsbi1xckh3dEFaZTNoTU50bmRDRVgzdlVfbUFJWGhTVWNIODgyV3BFV29QRjF2M1F4S2NHdGM?oc=5"
     },
     {
-      "en": "এগ্রিকালচার শিল্প দক্ষতা পরিষদের সহ-সভাপতি মনোনীত হলেন সাকিফ শামীম",
-      "bn": "এগ্রিকালচার শিল্প দক্ষতা পরিষদের সহ-সভাপতি মনোনীত হলেন সাকিফ শামীম",
-      "src": "Google News RSS",
-      "dist": "Dhaka",
-      "crop": "aman",
-      "date": "Tue, 04 Aug 2026",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0teGQxdEswWXFNWm8wZ0QyQWNFRVV1NXp0X3dUX0ZrMkVQOVJYWWc0YWNfeEVmRkhTUlN0YU9Md1BOZG5YMFVMRlRCV2kzTEtQRjhV?oc=5"
-    },
-    {
       "en": "কৃষক কার্ড থাকলেই মিলবে আবহাওয়ার আগাম বার্তা, সাথে আরও যে ১০টি সরকারি সুবিধা",
       "bn": "কৃষক কার্ড থাকলেই মিলবে আবহাওয়ার আগাম বার্তা, সাথে আরও যে ১০টি সরকারি সুবিধা",
       "src": "Google News RSS",
@@ -119,6 +110,15 @@
       "crop": "aman",
       "date": "Mon, 02 Nov 2026",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02N1doT0UzaUdqeUtza2JhZWVRb041WXdvYXRfTEloU3hmdnV5cUxVRWFhYWpfQ1Q1OGxlLUNyOXhKa1czMHNqMFUzeXc3N2FqZG1lMENteGpBVjVXUlE?oc=5"
+    },
+    {
+      "en": "এগ্রিকালচার শিল্প দক্ষতা পরিষদের সহ-সভাপতি মনোনীত হলেন সাকিফ শামীম",
+      "bn": "এগ্রিকালচার শিল্প দক্ষতা পরিষদের সহ-সভাপতি মনোনীত হলেন সাকিফ শামীম",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Tue, 04 Aug 2026",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0teGQxdEswWXFNWm8wZ0QyQWNFRVV1NXp0X3dUX0ZrMkVQOVJYWWc0YWNfeEVmRkhTUlN0YU9Md1BOZG5YMFVMRlRCV2kzTEtQRjhV?oc=5"
     },
     {
       "en": "ঋণ নিয়ে কৃষি খাতে ২৪ হাজার ৬০০ কোটি টাকার বৃহৎ কর্মসূচি নিচ্ছে সরকার",
@@ -130,15 +130,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KMHBlTzktMTJQbTBBN2k1XzAtcG0xb1hlZVZMcXJyX2lRNDZtRk1YMG4zQTZLVkhHTTM0TFdjZHM0SVItUGpranhRVnliY2wzT1U2T3h2dzhVUQ?oc=5"
     },
     {
-      "en": "কৃষকদের সুবিধা দিতে এসএএফ বাংলাদেশ ও নাবিল গ্রুপের সমঝোতা স্মারক",
-      "bn": "কৃষকদের সুবিধা দিতে এসএএফ বাংলাদেশ ও নাবিল গ্রুপের সমঝোতা স্মারক",
-      "src": "Google News RSS",
-      "dist": "Dhaka",
-      "crop": "aman",
-      "date": "Tue, 19 May 2026",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EcFRXSzRIdFgtRUJYZEtBaVlQUW1FZUF6ZElNSVppRUF0c2h5SVR4TlNCZ2VDR1NjR01oeVpFTEhYb1hSUE40dkdnQUJNcjZ0dlBDSTlNWm9tR0xfaDFVaGxaSFdaZmfSAXRBVV95cUxOY3NzbS1NY20wVlAydG1SanJJcE1sWGk3TWNrdDdmTWQ2ZHRaYzlFVHhPREdqMVNkejlGVGFkZTd2QnJjWmo2RW5QTWE0aGt4Smtha211eWZyN0J3V0ZlaHhWVG13SVM0ejF0dklEaEpnQnY3Nw?oc=5"
-    },
-    {
       "en": "জাতীয় কৃষি দিবস • কৃষি এখনো বাংলাদেশে কর্মসংস্থানের বড় খাত",
       "bn": "জাতীয় কৃষি দিবস • কৃষি এখনো বাংলাদেশে কর্মসংস্থানের বড় খাত",
       "src": "Google News RSS",
@@ -146,6 +137,15 @@
       "crop": "aman",
       "date": "Sat, 14 Nov 2026",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uMTd3ZWFDSXlJMklWZy04SV93SUJrY0pSdGdjay00WnA1ZEc3cG1mbTdCZ0Q5MElmQS1wY21nV0t1UVJHZ0lRQVU2YjRXbzRrbzd4LXNPc3QyalhPRld3NnNYOThFQ2ZTVFQ2a1FVVlNxLWs?oc=5"
+    },
+    {
+      "en": "কৃষকদের সুবিধা দিতে এসএএফ বাংলাদেশ ও নাবিল গ্রুপের সমঝোতা স্মারক",
+      "bn": "কৃষকদের সুবিধা দিতে এসএএফ বাংলাদেশ ও নাবিল গ্রুপের সমঝোতা স্মারক",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Tue, 19 May 2026",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EcFRXSzRIdFgtRUJYZEtBaVlQUW1FZUF6ZElNSVppRUF0c2h5SVR4TlNCZ2VDR1NjR01oeVpFTEhYb1hSUE40dkdnQUJNcjZ0dlBDSTlNWm9tR0xfaDFVaGxaSFdaZmfSAXRBVV95cUxOY3NzbS1NY20wVlAydG1SanJJcE1sWGk3TWNrdDdmTWQ2ZHRaYzlFVHhPREdqMVNkejlGVGFkZTd2QnJjWmo2RW5QTWE0aGt4Smtha211eWZyN0J3V0ZlaHhWVG13SVM0ejF0dklEaEpnQnY3Nw?oc=5"
     },
     {
       "en": "কৃষির মাধ্যমে উদ্যোক্তা ও কর্মসংস্থান সম্ভব",
