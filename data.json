@@ -1,5 +1,5 @@
 {
-  "updatedAt": "24 Dec 2026, 02:28 PM (Dhaka)",
+  "updatedAt": "25 Dec 2026, 02:44 PM (Dhaka)",
   "crops": [
     {
       "id": "aus",
@@ -9,7 +9,7 @@
       "py": 26.1,
       "buy": 38,
       "peak": 48,
-      "change": -0.8
+      "change": -1.2
     },
     {
       "id": "aman",
@@ -19,7 +19,7 @@
       "py": 146.8,
       "buy": 39,
       "peak": 50,
-      "change": -2.4
+      "change": -1.4
     },
     {
       "id": "boro",
@@ -37,9 +37,9 @@
       "bn": "আলু",
       "cy": 106.5,
       "py": 104.2,
-      "buy": 28,
+      "buy": 29,
       "peak": 52,
-      "change": 0.1
+      "change": 2.8
     },
     {
       "id": "onion",
@@ -47,9 +47,9 @@
       "bn": "পেঁয়াজ",
       "cy": 25.8,
       "py": 24.1,
-      "buy": 68,
+      "buy": 67,
       "peak": 115,
-      "change": 0.2
+      "change": -0.8
     },
     {
       "id": "lentil",
@@ -57,9 +57,9 @@
       "bn": "মসুর ডাল",
       "cy": 1.85,
       "py": 1.72,
-      "buy": 116,
+      "buy": 115,
       "peak": 148,
-      "change": 0.5
+      "change": -0.2
     },
     {
       "id": "garlic",
@@ -67,9 +67,9 @@
       "bn": "রসুন",
       "cy": 5.12,
       "py": 4.85,
-      "buy": 142,
+      "buy": 143,
       "peak": 235,
-      "change": -2.0
+      "change": -1.7
     },
     {
       "id": "wheat",
@@ -79,7 +79,7 @@
       "py": 11.2,
       "buy": 45,
       "peak": 56,
-      "change": -1.3
+      "change": -1.4
     },
     {
       "id": "chili",
@@ -87,9 +87,9 @@
       "bn": "শুকনা মরিচ",
       "cy": 1.65,
       "py": 1.58,
-      "buy": 285,
+      "buy": 292,
       "peak": 360,
-      "change": 0.2
+      "change": 2.3
     }
   ],
   "news": [
@@ -110,15 +110,6 @@
       "crop": "aman",
       "date": "Mon, 02 Nov 2026",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02N1doT0UzaUdqeUtza2JhZWVRb041WXdvYXRfTEloU3hmdnV5cUxVRWFhYWpfQ1Q1OGxlLUNyOXhKa1czMHNqMFUzeXc3N2FqZG1lMENteGpBVjVXUlE?oc=5"
-    },
-    {
-      "en": "পাহাড় থেকে সমতল: বাংলাদেশে বাড়ছে কফির চাষ",
-      "bn": "পাহাড় থেকে সমতল: বাংলাদেশে বাড়ছে কফির চাষ",
-      "src": "Google News RSS",
-      "dist": "Dhaka",
-      "crop": "aman",
-      "date": "Sat, 05 Sep 2026",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rVGU1czFqUDVkTllneUJJR0J0RnpUN29GeWNqMzAxemZtb3kzOUJaWUZ3TURIelR6X3JCc21Oc19LeW5pTjZiMWphSS1PbDVjdVIzaHhudVRTMlFpdmNEN3RDdjRWbUVNQVR3MVV1Ymw0cGN0OExNekxhSS0?oc=5"
     },
     {
       "en": "ঋণ নিয়ে কৃষি খাতে ২৪ হাজার ৬০০ কোটি টাকার বৃহৎ কর্মসূচি নিচ্ছে সরকার",
@@ -155,6 +146,15 @@
       "crop": "aman",
       "date": "Sun, 31 Jul 2022",
       "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOQS10YUtnSmN6S0lrdHhKRTJneWpBbEVvZ2ktUzdFRkdLODhDZnBSeVBqWXVoVDdrRDJwRkMwQXJBaFBEMnR1dmJXUE9RR2xRVHhpVTQ5akhONWFKU05PdllRWk1ZWGVrZ0ZKeHlBNTZXSHdxYk1UYVZwS3o2dzE2TFkxNThnUVctaG5GaGYtcVRHMnVFQXJIRkZLSV9zOEFGY0pZZ0x0c01PRG40TlZ5b09vaENURllFLU9TNU0zaC1tOHFRbWxiLUg1N2FuRU5UTnFoakdfUW9vemxFY283T3lIS0p1clhiRlVvOFVIYVVqZXVhR3FYb1haSVk5S242X2puR3BDVDZjbm1jQU5vcXhGMGNyU3ROYTlBeGE1R1JFSjhBVlA3SFUyeC1mUjJJakE4MHNFOEszcFBVa0lLbEJJbmdoWi1nekJERUNTZlJjRmtsVzlOVm5lUGZ1SHpTeXlzZ285OHdrbVpZci1RZFF1TC1FSmhkSS1wRmlocUZFeHFxbGVrY1U5Z1J0dWVFTEgySWttbDBOVUhkcm1hVWtiVXNRSW10VUd6SWgyaHhoTzR4NDFyeC1qRGtYUUNNSXhGUHFCUmg2WjdWX3B4SGcybkt6TXNEcVNGNF9PNE1HQkk4elNPVDlhYjgyeTJFMmdlY2ZtRmZlb0QySGJtY3Y2T2x6bjlNdXBUQy1oT0pjbW9XcWtyRU5yTEMxLU5OU1BSb2JKeHp5RC1yNzA0TEg5a2pTekhmZTBQVGNZRDF5Mk94SVQ1Yw?oc=5"
+    },
+    {
+      "en": "কীটনাশক আমদানি কমেছে, ফসল উৎপাদন ব্যাহতের শঙ্কা",
+      "bn": "কীটনাশক আমদানি কমেছে, ফসল উৎপাদন ব্যাহতের শঙ্কা",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Tue, 14 Feb 2023",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QYWhRTDFMMTVCek5jeEVINGk0c1ZQZ3c0UTRLVjNuekRvMlNxSnZEYW9ISmZTRl9pUDVzejEyS3lXbDJTdHYxRWg4bTV1NmlGa2xPYlcyV0Y4NDJmanVVb0NHeVdyaUdXZnpyVVh1M0tWcWRrM3Zsc0NLTQ?oc=5"
     },
     {
       "en": "বাংলাদেশে সবচেয়ে লাভজনক ফসল কোনটি?",
