@@ -1,5 +1,5 @@
 {
-  "updatedAt": "25 Dec 2026, 02:44 PM (Dhaka)",
+  "updatedAt": "26 Dec 2026, 02:20 PM (Dhaka)",
   "crops": [
     {
       "id": "aus",
@@ -7,9 +7,9 @@
       "bn": "আউশ ধান",
       "cy": 27.5,
       "py": 26.1,
-      "buy": 38,
+      "buy": 37,
       "peak": 48,
-      "change": -1.2
+      "change": -1.9
     },
     {
       "id": "aman",
@@ -17,9 +17,9 @@
       "bn": "আমন ধান",
       "cy": 150.2,
       "py": 146.8,
-      "buy": 39,
+      "buy": 41,
       "peak": 50,
-      "change": -1.4
+      "change": 2.5
     },
     {
       "id": "boro",
@@ -29,7 +29,7 @@
       "py": 205.3,
       "buy": 42,
       "peak": 54,
-      "change": -0.2
+      "change": -0.1
     },
     {
       "id": "potato",
@@ -39,7 +39,7 @@
       "py": 104.2,
       "buy": 29,
       "peak": 52,
-      "change": 2.8
+      "change": 3.3
     },
     {
       "id": "onion",
@@ -47,9 +47,9 @@
       "bn": "পেঁয়াজ",
       "cy": 25.8,
       "py": 24.1,
-      "buy": 67,
+      "buy": 69,
       "peak": 115,
-      "change": -0.8
+      "change": 1.4
     },
     {
       "id": "lentil",
@@ -57,9 +57,9 @@
       "bn": "মসুর ডাল",
       "cy": 1.85,
       "py": 1.72,
-      "buy": 115,
+      "buy": 119,
       "peak": 148,
-      "change": -0.2
+      "change": 3.3
     },
     {
       "id": "garlic",
@@ -67,9 +67,9 @@
       "bn": "রসুন",
       "cy": 5.12,
       "py": 4.85,
-      "buy": 143,
+      "buy": 147,
       "peak": 235,
-      "change": -1.7
+      "change": 1.2
     },
     {
       "id": "wheat",
@@ -79,7 +79,7 @@
       "py": 11.2,
       "buy": 45,
       "peak": 56,
-      "change": -1.4
+      "change": -2.8
     },
     {
       "id": "chili",
@@ -87,9 +87,9 @@
       "bn": "শুকনা মরিচ",
       "cy": 1.65,
       "py": 1.58,
-      "buy": 292,
+      "buy": 278,
       "peak": 360,
-      "change": 2.3
+      "change": -2.4
     }
   ],
   "news": [
@@ -148,15 +148,6 @@
       "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOQS10YUtnSmN6S0lrdHhKRTJneWpBbEVvZ2ktUzdFRkdLODhDZnBSeVBqWXVoVDdrRDJwRkMwQXJBaFBEMnR1dmJXUE9RR2xRVHhpVTQ5akhONWFKU05PdllRWk1ZWGVrZ0ZKeHlBNTZXSHdxYk1UYVZwS3o2dzE2TFkxNThnUVctaG5GaGYtcVRHMnVFQXJIRkZLSV9zOEFGY0pZZ0x0c01PRG40TlZ5b09vaENURllFLU9TNU0zaC1tOHFRbWxiLUg1N2FuRU5UTnFoakdfUW9vemxFY283T3lIS0p1clhiRlVvOFVIYVVqZXVhR3FYb1haSVk5S242X2puR3BDVDZjbm1jQU5vcXhGMGNyU3ROYTlBeGE1R1JFSjhBVlA3SFUyeC1mUjJJakE4MHNFOEszcFBVa0lLbEJJbmdoWi1nekJERUNTZlJjRmtsVzlOVm5lUGZ1SHpTeXlzZ285OHdrbVpZci1RZFF1TC1FSmhkSS1wRmlocUZFeHFxbGVrY1U5Z1J0dWVFTEgySWttbDBOVUhkcm1hVWtiVXNRSW10VUd6SWgyaHhoTzR4NDFyeC1qRGtYUUNNSXhGUHFCUmg2WjdWX3B4SGcybkt6TXNEcVNGNF9PNE1HQkk4elNPVDlhYjgyeTJFMmdlY2ZtRmZlb0QySGJtY3Y2T2x6bjlNdXBUQy1oT0pjbW9XcWtyRU5yTEMxLU5OU1BSb2JKeHp5RC1yNzA0TEg5a2pTekhmZTBQVGNZRDF5Mk94SVQ1Yw?oc=5"
     },
     {
-      "en": "কীটনাশক আমদানি কমেছে, ফসল উৎপাদন ব্যাহতের শঙ্কা",
-      "bn": "কীটনাশক আমদানি কমেছে, ফসল উৎপাদন ব্যাহতের শঙ্কা",
-      "src": "Google News RSS",
-      "dist": "Dhaka",
-      "crop": "aman",
-      "date": "Tue, 14 Feb 2023",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QYWhRTDFMMTVCek5jeEVINGk0c1ZQZ3c0UTRLVjNuekRvMlNxSnZEYW9ISmZTRl9pUDVzejEyS3lXbDJTdHYxRWg4bTV1NmlGa2xPYlcyV0Y4NDJmanVVb0NHeVdyaUdXZnpyVVh1M0tWcWRrM3Zsc0NLTQ?oc=5"
-    },
-    {
       "en": "বাংলাদেশে সবচেয়ে লাভজনক ফসল কোনটি?",
       "bn": "বাংলাদেশে সবচেয়ে লাভজনক ফসল কোনটি?",
       "src": "Google News RSS",
@@ -164,6 +155,15 @@
       "crop": "aman",
       "date": "Tue, 12 Aug 2025",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xTmRKN21yV3dDMUc2SExxelh6alVGc0tOOENrOEpRSmtkVTJsb1pzc1E2NUtpREU3MDIxQzR4OWtCRTM5ZDRQVlVSazBWNEJQS2xWQm5rcTFSWGU4aXM1LVlraXphMjQ?oc=5"
+    },
+    {
+      "en": "ব্রয়লার মুরগির মাংস ঝুঁকিপূর্ণ নয়: কৃষিমন্ত্রী",
+      "bn": "ব্রয়লার মুরগির মাংস ঝুঁকিপূর্ণ নয়: কৃষিমন্ত্রী",
+      "src": "Google News RSS",
+      "dist": "Dhaka",
+      "crop": "aman",
+      "date": "Thu, 12 Jan 2023",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzFtNmI0VVBrb0YxSl9RZmstcHRZTGdFVGJ0UW9hbF9DaFFKTG1UQm82cm5kUWZIdjJXZDFLSUk2RTFQQW05eE9CcHBwa0x3VUs4WTJPNlVFQkRBQTE5NWtOenp5UllaRkdpaTduVk5WekxrUENrV1FFRzFvaFNONllSRXVfUmVHUUdzbTJUN096eS1CUmM2b2ZRcw?oc=5"
     }
   ]
 }
