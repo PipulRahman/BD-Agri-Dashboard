@@ -1,5 +1,5 @@
 {
-  "updatedAt": "30 Dec 2026, 03:05 PM (Dhaka)",
+  "updatedAt": "31 Dec 2026, 03:03 PM (Dhaka)",
   "crops": [
     {
       "id": "aus",
@@ -9,7 +9,7 @@
       "py": 26.1,
       "buy": 39,
       "peak": 48,
-      "change": 3.0
+      "change": 2.4
     },
     {
       "id": "aman",
@@ -19,7 +19,7 @@
       "py": 146.8,
       "buy": 41,
       "peak": 50,
-      "change": 1.3
+      "change": 3.2
     },
     {
       "id": "boro",
@@ -29,7 +29,7 @@
       "py": 205.3,
       "buy": 43,
       "peak": 54,
-      "change": 3.0
+      "change": 1.8
     },
     {
       "id": "potato",
@@ -39,7 +39,7 @@
       "py": 104.2,
       "buy": 28,
       "peak": 52,
-      "change": 0.8
+      "change": 0.1
     },
     {
       "id": "onion",
@@ -49,7 +49,7 @@
       "py": 24.1,
       "buy": 70,
       "peak": 115,
-      "change": 3.4
+      "change": 2.4
     },
     {
       "id": "lentil",
@@ -57,9 +57,9 @@
       "bn": "মসুর ডাল",
       "cy": 1.85,
       "py": 1.72,
-      "buy": 112,
+      "buy": 116,
       "peak": 148,
-      "change": -2.9
+      "change": 1.2
     },
     {
       "id": "garlic",
@@ -67,9 +67,9 @@
       "bn": "রসুন",
       "cy": 5.12,
       "py": 4.85,
-      "buy": 149,
+      "buy": 146,
       "peak": 235,
-      "change": 2.5
+      "change": 0.8
     },
     {
       "id": "wheat",
@@ -77,9 +77,9 @@
       "bn": "গম",
       "cy": 11.8,
       "py": 11.2,
-      "buy": 45,
+      "buy": 46,
       "peak": 56,
-      "change": -1.9
+      "change": -0.5
     },
     {
       "id": "chili",
@@ -87,9 +87,9 @@
       "bn": "শুকনা মরিচ",
       "cy": 1.65,
       "py": 1.58,
-      "buy": 292,
+      "buy": 290,
       "peak": 360,
-      "change": 2.5
+      "change": 1.9
     }
   ],
   "news": [
